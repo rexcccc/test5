@@ -645,7 +645,7 @@ public final class PaymentPopup {
             }
 
             // 2. Dark expanding void-core with thin glowing horizon rim (black hole bursting open)
-            int voidR = Math.round(10 + Math.pow(boom, 0.58) * 64f);
+            int voidR = (int) Math.round(10 + Math.pow(boom, 0.58) * 64f);
             float voidA = inv * 0.92f;
             for (int dy = -voidR; dy <= voidR; dy += 4) {
                 int hw = (int) Math.round(Math.sqrt(Math.max(0.0, voidR * voidR - dy * dy)) * 1.06);
